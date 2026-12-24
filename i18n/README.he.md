@@ -24,7 +24,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="גרסת npm"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=%D7%A9%D7%97%D7%A8%D7%95%D7%A8" alt="השחרור האחרון"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-%D7%9E%D7%A9%D7%95%D7%9C%D7%91-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code ו-Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-%D7%9E%D7%A9%D7%95%D7%9C%D7%91-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex ו-OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-%D7%A0%D7%AA%D7%9E%D7%9A-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows, macOS, Linux">
   <img src="https://img.shields.io/badge/100%25-%D7%9E%D7%A7%D7%95%D7%9E%D7%99-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100% מקומי">
   <img src="https://img.shields.io/badge/%D7%9C%D7%95%D7%97-12%20%D7%A9%D7%A4%D7%95%D7%AA-863bff?style=flat-square&labelColor=0E0E0E" alt="12 שפות">
@@ -445,8 +445,8 @@ harnessup uninstall   # מסיר את הכול בנקיון
 |---|:---:|---|
 | **Claude Code** | ✅ מחובר | CLI, אפליקציית דסקטופ והרחבות IDE, עם חשבון או דרך API |
 | **Codex** | ✅ מחובר | CLI, אפליקציית דסקטופ והרחבות IDE, עם חשבון או דרך API |
+| **OpenCode** | ✅ מחובר | CLI, בתוכנית Ultra |
 | **Cursor** | 🔜 בקרוב | |
-| **OpenCode** | 🔜 בקרוב | |
 | **Hermes Agent** | 🔜 בקרוב | |
 
 **Code Deck** כבר מריץ מעל 17 CLI של סוכנים זה לצד זה, ו-**Mirror Master** שומר על קובצי ההוראות של 8 harnesses מסונכרנים.
@@ -529,7 +529,7 @@ harnessup uninstall   # מסיר את הכול בנקיון
         <li>🔏 אישור חתימת קוד ל-Windows, כדי שאזהרת SmartScreen תיעלם</li>
         <li>🍎 בדיקות ותמיכה על מחשבי macOS ו-Linux אמיתיים</li>
         <li>📦 חבילות winget, Scoop, Chocolatey, Homebrew ו-Snap</li>
-        <li>🤖 שילוב עם סוכנים נוספים: Cursor, OpenCode, Hermes Agent</li>
+        <li>🤖 שילוב עם סוכנים נוספים: Cursor, Hermes Agent</li>
         <li>🌍 שמירה על לוח הבקרה והאתר ב-12 שפות</li>
       </ul>
     </td>

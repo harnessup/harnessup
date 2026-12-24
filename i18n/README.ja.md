@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="npm バージョン"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9" alt="最新リリース"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-%E9%80%A3%E6%90%BA%E6%B8%88%E3%81%BF-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code と Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-%E9%80%A3%E6%90%BA%E6%B8%88%E3%81%BF-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex と OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-%E5%AF%BE%E5%BF%9C-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows、macOS、Linux">
   <img src="https://img.shields.io/badge/100%25-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100% ローカル">
   <img src="https://img.shields.io/badge/%E3%83%91%E3%83%8D%E3%83%AB-12%20%E8%A8%80%E8%AA%9E-863bff?style=flat-square&labelColor=0E0E0E" alt="パネル 12 言語">
@@ -443,8 +443,8 @@ harnessup uninstall   # きれいに取り除きます
 |---|:---:|---|
 | **Claude Code** | ✅ 統合済み | CLI、デスクトップアプリ、IDE 拡張。アカウントまたは API で利用 |
 | **Codex** | ✅ 統合済み | CLI、デスクトップアプリ、IDE 拡張。アカウントまたは API で利用 |
+| **OpenCode** | ✅ 統合済み | CLI。Ultra プランで利用 |
 | **Cursor** | 🔜 近日公開 | |
-| **OpenCode** | 🔜 近日公開 | |
 | **Hermes Agent** | 🔜 近日公開 | |
 
 **Code Deck** は、17 以上のエージェント CLI を並べて動かせます。**Mirror Master** は、8 つのハーネスの指示ファイルを同期します。
@@ -527,7 +527,7 @@ harnessup uninstall   # きれいに取り除きます
         <li>🔏 Windows のコード署名証明書。SmartScreen の警告をなくすため</li>
         <li>🍎 実際の macOS と Linux マシンでのテストとサポート</li>
         <li>📦 winget、Scoop、Chocolatey、Homebrew、Snap のパッケージ</li>
-        <li>🤖 より多くのエージェントとの統合：Cursor、OpenCode、Hermes Agent</li>
+        <li>🤖 より多くのエージェントとの統合：Cursor、Hermes Agent</li>
         <li>🌍 ダッシュボードとサイトを 12 言語に保つこと</li>
       </ul>
     </td>

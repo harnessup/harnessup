@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="versión de npm"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=versión" alt="Última versión"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-integrado-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code y Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-integrado-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex y OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-compatible-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows, macOS, Linux">
   <img src="https://img.shields.io/badge/100%25-local-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100% local">
   <img src="https://img.shields.io/badge/panel-12%20idiomas-863bff?style=flat-square&labelColor=0E0E0E" alt="12 idiomas">
@@ -443,8 +443,8 @@ Instala HarnessUp en esta máquina: ejecuta npm install -g harnessup (sin Node: 
 |---|:---:|---|
 | **Claude Code** | ✅ Integrado | CLI, app de escritorio y extensiones de IDE, con cuenta o vía API |
 | **Codex** | ✅ Integrado | CLI, app de escritorio y extensiones de IDE, con cuenta o vía API |
+| **OpenCode** | ✅ Integrado | CLI, en el plan Ultra |
 | **Cursor** | 🔜 Próximamente | |
-| **OpenCode** | 🔜 Próximamente | |
 | **Hermes Agent** | 🔜 Próximamente | |
 
 **Code Deck** ya ejecuta más de 17 CLIs de agentes lado a lado, y **Mirror Master** mantiene sincronizados los archivos de instrucciones de 8 harnesses.
@@ -527,7 +527,7 @@ Ejecuta <code>harnessup uninstall</code>. Para pausar sin desinstalar, activa <b
         <li>🔏 Un certificado de firma de código para Windows, para que desaparezca la advertencia de SmartScreen</li>
         <li>🍎 Pruebas y soporte en máquinas reales con macOS y Linux</li>
         <li>📦 Paquetes para winget, Scoop, Chocolatey, Homebrew y Snap</li>
-        <li>🤖 Integración con más agentes: Cursor, OpenCode, Hermes Agent</li>
+        <li>🤖 Integración con más agentes: Cursor, Hermes Agent</li>
         <li>🌍 Mantener el panel y el sitio en 12 idiomas</li>
       </ul>
     </td>

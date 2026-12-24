@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="npm संस्करण"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3" alt="नवीनतम संस्करण"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-%E0%A4%8F%E0%A4%95%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code और Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-%E0%A4%8F%E0%A4%95%E0%A5%80%E0%A4%95%E0%A5%83%E0%A4%A4-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex और OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows, macOS, Linux">
   <img src="https://img.shields.io/badge/100%25-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BE%E0%A4%A8%E0%A5%80%E0%A4%AF-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100 % स्थानीय">
   <img src="https://img.shields.io/badge/%E0%A4%AA%E0%A5%88%E0%A4%A8%E0%A4%B2-12%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE%E0%A4%8F%E0%A4%81-863bff?style=flat-square&labelColor=0E0E0E" alt="12 भाषाएँ">
@@ -443,8 +443,8 @@ harnessup uninstall   # इसे साफ़-सुथरा हटाता �
 |---|:---:|---|
 | **Claude Code** | ✅ एकीकृत | CLI, डेस्कटॉप ऐप और IDE extensions, खाते के साथ या API से |
 | **Codex** | ✅ एकीकृत | CLI, डेस्कटॉप ऐप और IDE extensions, खाते के साथ या API से |
+| **OpenCode** | ✅ एकीकृत | CLI, Ultra प्लान में |
 | **Cursor** | 🔜 जल्द आ रहा है | |
-| **OpenCode** | 🔜 जल्द आ रहा है | |
 | **Hermes Agent** | 🔜 जल्द आ रहा है | |
 
 **Code Deck** पहले से 17+ एजेंट CLI साथ-साथ चलाता है, और **Mirror Master** 8 harnesses की निर्देश फ़ाइलों को मेल में रखता है।
@@ -527,7 +527,7 @@ harnessup uninstall   # इसे साफ़-सुथरा हटाता �
         <li>🔏 एक Windows code-signing certificate, ताकि SmartScreen चेतावनी चली जाए</li>
         <li>🍎 असली macOS और Linux मशीनों पर टेस्टिंग और सपोर्ट</li>
         <li>📦 winget, Scoop, Chocolatey, Homebrew और Snap पैकेज</li>
-        <li>🤖 और एजेंट्स के साथ इंटीग्रेशन: Cursor, OpenCode, Hermes Agent</li>
+        <li>🤖 और एजेंट्स के साथ इंटीग्रेशन: Cursor, Hermes Agent</li>
         <li>🌍 dashboard और साइट को 12 भाषाओं में रखना</li>
       </ul>
     </td>

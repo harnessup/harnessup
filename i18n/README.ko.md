@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="npm 버전"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=%EB%A6%B4%EB%A6%AC%EC%8A%A4" alt="최신 릴리스"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-%EC%97%B0%EB%8F%99%EB%90%A8-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code와 Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-%EC%97%B0%EB%8F%99%EB%90%A8-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex와 OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-%EC%A7%80%EC%9B%90-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows, macOS, Linux">
   <img src="https://img.shields.io/badge/100%25-%EB%A1%9C%EC%BB%AC-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100% 로컬">
   <img src="https://img.shields.io/badge/%ED%8C%A8%EB%84%90-12%EA%B0%9C%20%EC%96%B8%EC%96%B4-863bff?style=flat-square&labelColor=0E0E0E" alt="패널 12개 언어">
@@ -443,8 +443,8 @@ harnessup uninstall   # 깔끔하게 제거해요
 |---|:---:|---|
 | **Claude Code** | ✅ 연동됨 | CLI, 데스크톱 앱, IDE 확장. 계정 또는 API로 사용 |
 | **Codex** | ✅ 연동됨 | CLI, 데스크톱 앱, IDE 확장. 계정 또는 API로 사용 |
+| **OpenCode** | ✅ 연동됨 | CLI. Ultra 플랜에서 사용 |
 | **Cursor** | 🔜 곧 출시 | |
-| **OpenCode** | 🔜 곧 출시 | |
 | **Hermes Agent** | 🔜 곧 출시 | |
 
 **Code Deck**은 이미 17개 이상의 에이전트 CLI를 나란히 실행하고, **Mirror Master**는 8개 하네스의 지침 파일을 동기화해 줘요.
@@ -527,7 +527,7 @@ harnessup uninstall   # 깔끔하게 제거해요
         <li>🔏 Windows 코드 서명 인증서. SmartScreen 경고를 없애기 위해서예요</li>
         <li>🍎 실제 macOS 및 Linux 컴퓨터에서의 테스트와 지원</li>
         <li>📦 winget, Scoop, Chocolatey, Homebrew, Snap 패키지</li>
-        <li>🤖 더 많은 에이전트와의 연동: Cursor, OpenCode, Hermes Agent</li>
+        <li>🤖 더 많은 에이전트와의 연동: Cursor, Hermes Agent</li>
         <li>🌍 대시보드와 사이트를 12개 언어로 유지</li>
       </ul>
     </td>

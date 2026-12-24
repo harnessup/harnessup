@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="versione di npm"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=versione" alt="Ultima versione"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-integrato-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code e Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-integrato-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex e OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-supportato-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows, macOS, Linux">
   <img src="https://img.shields.io/badge/100%25-locale-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100% locale">
   <img src="https://img.shields.io/badge/pannello-12%20lingue-863bff?style=flat-square&labelColor=0E0E0E" alt="12 lingue">
@@ -443,8 +443,8 @@ Hai trovato una vulnerabilità? Segui [SECURITY.md](../SECURITY.md) invece di ap
 |---|:---:|---|
 | **Claude Code** | ✅ Integrato | CLI, app desktop ed estensioni IDE, con account o tramite API |
 | **Codex** | ✅ Integrato | CLI, app desktop ed estensioni IDE, con account o tramite API |
+| **OpenCode** | ✅ Integrato | CLI, con il piano Ultra |
 | **Cursor** | 🔜 In arrivo | |
-| **OpenCode** | 🔜 In arrivo | |
 | **Hermes Agent** | 🔜 In arrivo | |
 
 **Code Deck** esegue già oltre 17 CLI di agenti affiancate, e **Mirror Master** mantiene sincronizzati i file di istruzioni di 8 harness.
@@ -527,7 +527,7 @@ Esegui <code>harnessup uninstall</code>. Per mettere in pausa senza disinstallar
         <li>🔏 Un certificato di firma del codice per Windows, così l'avviso di SmartScreen scompare</li>
         <li>🍎 Test e supporto su macchine reali con macOS e Linux</li>
         <li>📦 Pacchetti per winget, Scoop, Chocolatey, Homebrew e Snap</li>
-        <li>🤖 Integrazione con più agenti: Cursor, OpenCode, Hermes Agent</li>
+        <li>🤖 Integrazione con più agenti: Cursor, Hermes Agent</li>
         <li>🌍 Mantenere la dashboard e il sito in 12 lingue</li>
       </ul>
     </td>

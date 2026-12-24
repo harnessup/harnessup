@@ -24,7 +24,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="إصدار npm"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=%D8%A7%D9%84%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1" alt="أحدث إصدار"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-%D9%85%D8%AF%D9%85%D8%AC-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code وCodex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-%D9%85%D8%AF%D9%85%D8%AC-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex وOpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-%D9%85%D8%AF%D8%B9%D9%88%D9%85-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows وmacOS وLinux">
   <img src="https://img.shields.io/badge/100%25-%D9%85%D8%AD%D9%84%D9%8A-C6FF00?style=flat-square&labelColor=0E0E0E" alt="محلي 100%">
   <img src="https://img.shields.io/badge/%D9%84%D9%88%D8%AD%D8%A9-12%20%D9%84%D8%BA%D8%A9-863bff?style=flat-square&labelColor=0E0E0E" alt="12 لغة">
@@ -445,8 +445,8 @@ harnessup uninstall   # يزيله نظيفاً
 |---|:---:|---|
 | **Claude Code** | ✅ مدمج | CLI وتطبيق سطح المكتب وإضافات IDE، بحساب أو عبر API |
 | **Codex** | ✅ مدمج | CLI وتطبيق سطح المكتب وإضافات IDE، بحساب أو عبر API |
+| **OpenCode** | ✅ مدمج | CLI، ضمن خطة Ultra |
 | **Cursor** | 🔜 قريباً | |
-| **OpenCode** | 🔜 قريباً | |
 | **Hermes Agent** | 🔜 قريباً | |
 
 **Code Deck** يشغّل أكثر من 17 واجهة سطر أوامر لوكلاء جنباً إلى جنب، و**Mirror Master** يُبقي ملفات التعليمات لـ 8 harnesses متزامنة.
@@ -529,7 +529,7 @@ harnessup uninstall   # يزيله نظيفاً
         <li>🔏 شهادة توقيع كود لـ Windows، لكي يختفي تحذير SmartScreen</li>
         <li>🍎 اختبار ودعم على أجهزة macOS وLinux حقيقية</li>
         <li>📦 حزم winget وScoop وChocolatey وHomebrew وSnap</li>
-        <li>🤖 تكامل مع وكلاء أكثر: Cursor وOpenCode وHermes Agent</li>
+        <li>🤖 تكامل مع وكلاء أكثر: Cursor وHermes Agent</li>
         <li>🌍 إبقاء اللوحة والموقع بـ 12 لغة</li>
       </ul>
     </td>

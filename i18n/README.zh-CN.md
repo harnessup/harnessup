@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessup"><img src="https://img.shields.io/npm/v/harnessup?style=flat-square&color=C6FF00&labelColor=0E0E0E&label=npm" alt="npm 版本"></a>
   <a href="https://github.com/harnessup/harnessup/releases/latest"><img src="https://img.shields.io/github/v/release/harnessup/harnessup?style=flat-square&color=863bff&labelColor=0E0E0E&label=%E5%8F%91%E5%B8%83" alt="最新发布"></a>
-  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex-%E5%B7%B2%E9%9B%86%E6%88%90-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code 和 Codex">
+  <img src="https://img.shields.io/badge/Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode-%E5%B7%B2%E9%9B%86%E6%88%90-C6FF00?style=flat-square&labelColor=0E0E0E" alt="Claude Code, Codex 和 OpenCode">
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-%E6%94%AF%E6%8C%81-863bff?style=flat-square&labelColor=0E0E0E" alt="Windows、macOS、Linux">
   <img src="https://img.shields.io/badge/100%25-%E6%9C%AC%E5%9C%B0-C6FF00?style=flat-square&labelColor=0E0E0E" alt="100% 本地运行">
   <img src="https://img.shields.io/badge/%E9%9D%A2%E6%9D%BF-12%20%E7%A7%8D%E8%AF%AD%E8%A8%80-863bff?style=flat-square&labelColor=0E0E0E" alt="面板 12 种语言">
@@ -443,8 +443,8 @@ harnessup uninstall   # 干净地移除
 |---|:---:|---|
 | **Claude Code** | ✅ 已集成 | CLI、桌面应用和 IDE 扩展，使用账户或 API |
 | **Codex** | ✅ 已集成 | CLI、桌面应用和 IDE 扩展，使用账户或 API |
+| **OpenCode** | ✅ 已集成 | CLI，需 Ultra 套餐 |
 | **Cursor** | 🔜 即将推出 | |
-| **OpenCode** | 🔜 即将推出 | |
 | **Hermes Agent** | 🔜 即将推出 | |
 
 **Code Deck** 已能并排运行 17 个以上的智能体 CLI，**Mirror Master** 则让 8 种 harness 的指令文件保持同步。
@@ -527,7 +527,7 @@ harnessup uninstall   # 干净地移除
         <li>🔏 Windows 代码签名证书，以消除 SmartScreen 警告</li>
         <li>🍎 在真实的 macOS 和 Linux 设备上进行测试与支持</li>
         <li>📦 winget、Scoop、Chocolatey、Homebrew 和 Snap 软件包</li>
-        <li>🤖 接入更多智能体：Cursor、OpenCode、Hermes Agent</li>
+        <li>🤖 接入更多智能体：Cursor、Hermes Agent</li>
         <li>🌍 让仪表盘和网站持续支持 12 种语言</li>
       </ul>
     </td>
